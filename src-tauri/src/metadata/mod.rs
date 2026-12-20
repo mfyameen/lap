@@ -2,6 +2,8 @@
 pub(crate) mod apple_sidecar;
 pub(crate) mod embedded;
 pub(crate) mod files;
+#[allow(dead_code)] // not yet wired into scan/import
+pub(crate) mod google_takeout;
 pub(crate) mod keywords;
 mod merge;
 pub(crate) mod import_count;
